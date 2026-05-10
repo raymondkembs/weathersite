@@ -1,0 +1,62 @@
+.dashboard-container {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 20px;
+  max-width: 1400px;
+  width: 100%; 
+  margin: 0 auto; 
+  align-items: stretch;
+  padding:20px;
+  box-sizing: border-box;
+}
+
+.graph-section,
+.widget-section {
+  width: 100%;
+}
+
+/* Makes chart responsive */
+.graph-section {
+  min-width: 0;
+}
+
+/* Widget area */
+.widget-section {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Make Bet section span full width */
+.extra-section {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .dashboard-container {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 0 15px;
+    grid-template-columns: 1fr;
+  } 
+  .widget-section {
+    justify-content: stretch;
+  }
+
+  .extra-section {
+    grid-column: auto;
+  }
+}
+ 
+@media (max-width: 480px) {
+  .dashboard-container {
+    padding: 0 10px;
+  }
+}

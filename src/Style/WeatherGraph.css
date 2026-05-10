@@ -1,0 +1,128 @@
+.graph-card {
+  width: 100%;
+  background: #283963;
+   border-radius: 20px;
+
+  padding: 1.5rem;
+
+  box-sizing: border-box;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+}
+
+.graph-header {
+  margin-bottom: 1rem;
+}
+
+.graph-header h2 {
+  margin: 0;
+  font-size: clamp(1.3rem, 3vw, 2rem);
+  font-weight: 700;
+}
+
+.graph-header p {
+  margin-top: 0.4rem;
+  color: #d6e4ff;
+  font-size: clamp(0.85rem, 2vw, 1rem);
+}
+
+.graph-wrapper {
+  width: 100%;
+  height: clamp(260px, 50vw, 420px);
+  min-width: 0;
+}
+
+
+.metric-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.metric-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.08);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+  flex: 1 1 auto;
+  min-width: 110px;
+}
+
+.metric-btn:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+.metric-btn.active {
+  background: #4f8cff;
+  color: white;
+}
+
+
+/* Tablet */
+@media (max-width: 992px) {
+  .graph-wrapper {
+    height: 380px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .graph-card {
+    margin: 20px auto;
+    padding: 1rem;
+    border-radius: 16px;
+  }
+
+  .graph-wrapper {
+    height: 320px;
+  }
+
+  .graph-header {
+    text-align: center;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  .graph-wrapper {
+    height: 280px;
+  }
+  .metric-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .metric-btn {
+    width: 100%;
+    min-width: unset;
+  }
+} 
+
+
+/* @media (max-width: 768px) {
+  .graph-card {
+    max-width: 90%;
+    margin: 20px auto;
+
+    padding: 1.2rem 1rem;
+    border-radius: 16px;
+  }
+
+  .graph-wrapper {
+    height: 300px;
+  }
+
+  .graph-header {
+    text-align: center;
+  }
+} */

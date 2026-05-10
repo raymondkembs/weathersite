@@ -1,0 +1,14 @@
+.day {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(188, 166, 166, 0.2);
+  color: gray;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.day.active {
+  background: #007bff;
+  color: #fff;
+} 
